@@ -1,0 +1,116 @@
+.tasks {
+    width: 100%;
+    color: var(--colour-grey-80);
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+}
+
+.tasks--mobile {
+    width: calc(100% - (2 * var(--space-xs)));
+    padding: var(--space-xs);
+}
+
+.tasks__header {
+    width: 100%;
+    height: 40px;
+    border-bottom: 1px solid var(--colour-grey-20);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: var(--space-xs);
+}
+
+.app--dark .tasks__header {
+    border-bottom: 1px solid var(--colour-grey-50);
+}
+
+.tasks__header__left {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: var(--space-xs);
+}
+
+.tasks__header__left h1 {
+    font-size: var(--font-size-xl);
+}
+
+.app--dark .tasks__header h1 {
+    color: var(--colour-white);
+}
+
+.task-wrapper {
+    width: 100%;
+    min-height: 0px;
+    max-height: 650px;
+    overflow: scroll;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    margin-top: var(--space-s);
+}
+
+.completed-wrapper {
+    width: 100%;
+    opacity: 0.5;
+}
+
+.task {
+    width: calc(100% - (2 * var(--space-xs)));
+    min-height: 10px;
+    padding: var(--space-xs);
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: var(--space-xs);
+    flex-shrink: 0;
+    flex-direction: column;
+    border-bottom: 1px solid var(--colour-grey-20);
+}
+
+.app--dark .task {
+    border-bottom: 1px solid var(--colour-grey-70);
+}
+
+.task__content {
+    width: calc(100% - (2 * var(--space-xs)));
+    min-height: 10px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: var(--space-xs);
+    flex-shrink: 0;
+}
+
+.app--dark .task__content {
+    color: var(--colour-white);
+}
+
+.task__tags {
+    width: calc(100% - (2 * var(--space-xs)) - 36px);
+    min-height: 0px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-left: 30px;
+    gap: var(--space-xs);
+    flex-shrink: 0;
+    flex-wrap: wrap;
+}
+
+.task__tag {
+    height: 24px;
+    min-width: 10px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    border-radius: 5px;
+    padding-left: var(--space-xs);
+    padding-right: var(--space-xs);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: var(--space-xs);
+}

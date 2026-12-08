@@ -1,0 +1,66 @@
+.colour-picker__root {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    min-width: 0;
+}
+
+.colour-picker__saturation {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 200px;
+    min-height: 200px;
+    flex: none;
+    box-sizing: border-box;
+    cursor: crosshair;
+    touch-action: none;
+    border-radius: 5px;
+}
+
+.colour-picker__hue {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 18px;
+    min-height: 18px;
+    flex: none;
+    box-sizing: border-box;
+    cursor: crosshair;
+    touch-action: none;
+    border-radius: 5px;
+    background: linear-gradient(to right,
+            #f00,
+            #ff0,
+            #0f0,
+            #0ff,
+            #00f,
+            #f0f,
+            #f00);
+}
+
+.colour-picker__saturation__indicator {
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    border: 2px solid white;
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px #333;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    box-sizing: border-box;
+}
+
+.colour-picker__hue__indicator {
+    position: absolute;
+    top: 50%;
+    width: 10px;
+    height: 24px;
+    border: 2px solid white;
+    border-radius: 3px;
+    box-shadow: 0 0 0 1px #333;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    box-sizing: border-box;
+}

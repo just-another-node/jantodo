@@ -1,0 +1,40 @@
+.theme-input {
+    width: 60px;
+    height: 30px;
+    background-color: var(--colour-grey-light);
+    position: absolute;
+    margin: auto;
+    top: var(--space-s);
+    right: var(--space-s);
+    cursor: pointer;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.theme-input__light,
+.theme-input__dark {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.theme-input--light .theme-input__dark {
+    background-color: var(--colour-grey-30);
+}
+
+.theme-input--light .theme-input__light {
+    background-color: var(--colour-secondary-70);
+}
+
+.theme-input--dark .theme-input__dark {
+    background-color: var(--colour-secondary-70);
+}
+
+.theme-input--dark .theme-input__light {
+    background-color: var(--colour-grey-30);
+}

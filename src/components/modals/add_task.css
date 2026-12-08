@@ -1,0 +1,110 @@
+.add-task {
+    width: 600px;
+    min-height: 30px;
+    background-color: var(--colour-grey-10);
+    border-radius: 5px;
+    padding: var(--space-s);
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+}
+
+.add-task--mobile {
+    width: 80vw;
+}
+
+.add-task__wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.add-task__input {
+    width: calc(600px - 30px - var(--space-s));
+}
+
+.add-task--mobile .add-task__input {
+    width: calc(80vw - 30px - var(--space-s));
+}
+
+.add-task__button {
+    width: 30px;
+}
+
+.add-task__meta {
+    width: 100%;
+    min-height: 0px;
+    margin-top: var(--space-xs);
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.add-task__tag,
+.add-task__project {
+    height: 28px;
+    min-width: 10px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    border-radius: 5px;
+    padding-left: var(--space-xs);
+    padding-right: var(--space-xs);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: var(--space-xs);
+    margin-top: 8px;
+    gap: var(--space-xs);
+}
+
+.add-task__project {
+    background-color: var(--colour-primary);
+}
+
+.add-task__project div {
+    height: 16px;
+    width: 16px;
+}
+
+.add-task__project div svg {
+    height: 16px;
+}
+
+.add-task__selects {
+    width: 100%;
+    min-height: 30px;
+    margin-top: var(--space-xs);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.add-task__selects__input {
+    width: 47%;
+    height: 40px;
+    overflow-y: visible;
+    background-color: bisque;
+}
+
+.add-task__meta__button {
+    width: 16px;
+    height: 16px;
+    outline: none;
+    border: 2px solid var(--colour-grey-10);
+    background-color: var(--colour-grey-10);
+    color: var(--colour-grey-60);
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: border 0.2s ease-in-out;
+}
+
+.add-task__meta__button:focus,
+.add-task__meta__button:hover {
+    border: 2px solid var(--colour-grey-80);
+}

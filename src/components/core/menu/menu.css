@@ -1,0 +1,46 @@
+.menu {
+    background-color: var(--colour-primary);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-direction: column;
+    position: relative;
+}
+
+.app--dark .menu {
+    background-color: var(--colour-primary-60);
+}
+
+.menu--desktop {
+    width: calc(var(--menu-width) - (2 * var(--space-s)));
+    height: calc(var(--app-content-height) - (2 * var(--space-s)));
+    padding: var(--space-s);
+}
+
+.menu--mobile {
+    flex-shrink: 0;
+    width: calc(100vw - (2 * var(--space-s)));
+    height: calc(100vh - (2 * var(--space-s)));
+    padding: var(--space-s);
+    margin-left: -100vw;
+    transition: margin-left 0.2s ease-in-out;
+}
+
+.menu--mobile--open {
+    margin-left: 0px;
+}
+
+.menu__logo {
+    cursor: default;
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-bold);
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: var(--space-xs)
+}
+
+.menu__top {
+    width: 100%;
+}

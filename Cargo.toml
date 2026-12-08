@@ -1,0 +1,24 @@
+[package]
+name = "JanToDo"
+version = "0.1.0"
+authors = ["just-another-node <imjustanotherproton@proton.me>"]
+edition = "2021"
+
+[dependencies]
+dioxus = { version = "0.7.1", features = [] }
+dioxus-desktop = "0.7.10"
+dioxus-heroicons = "0.4.1"
+dioxus-free-icons = { version = "0.10.0", features = ["lucide"] }
+rusqlite = { version = "0.41.1", features = ["chrono", "bundled"]}
+sysdirs = { version = "0.9.4", features = ["android-auto"] }
+tokio = "1.54.1"
+rand = "0.10.3"
+chrono = "0.4.45"
+uuid = { version = "1.29.0", features = ["v4"] }
+
+
+[features]
+default = ["desktop"]
+web = ["dioxus/web"]
+desktop = ["dioxus/desktop"]
+mobile = ["dioxus/mobile"]

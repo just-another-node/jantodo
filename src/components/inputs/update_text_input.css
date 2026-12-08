@@ -1,0 +1,25 @@
+.update-text-input {
+    width: 400px;
+    height: 130px;
+    background-color: var(--colour-grey-10);
+    border-radius: 5px;
+    padding: var(--space-s);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+}
+
+.update-text-input span {
+    color: var(--colour-grey-80);
+    font-size: var(--font-size-s);
+}
+
+.update-text-input__buttons {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row-reverse;
+    gap: var(--space-s)
+}

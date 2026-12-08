@@ -1,0 +1,42 @@
+.checkbox-input {
+    appearance: none;
+    background-color: var(--colour-grey-10);
+    margin: 0;
+    font: inherit;
+    color: currentColor;
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--colour-grey-30);
+    border-radius: 5px;
+    display: grid;
+    place-content: center;
+    flex-shrink: 0;
+    outline: none;
+    transition: border 0.1s ease-in-out;
+    cursor: pointer;
+}
+
+.app--dark .checkbox-input {
+    border: 2px solid var(--colour-grey-70);
+}
+
+.checkbox-input::before {
+    content: "";
+    width: 10px;
+    height: 10px;
+    clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
+    transform: scale(0);
+    transform-origin: bottom left;
+    transition: 120ms transform ease-in-out;
+    box-shadow: inset 1em 1em var(--colour-primary);
+    background-color: CanvasText;
+}
+
+.checkbox-input:checked::before {
+    transform: scale(1);
+}
+
+.checkbox-input:focus,
+.checkbox-input:hover {
+    border: 3px solid var(--colour-primary);
+}

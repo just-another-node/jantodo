@@ -1,0 +1,80 @@
+.close-button {
+    border: 0;
+    outline: none;
+    padding: 0;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    background-color: var(--colour-grey-30);
+    transition: background-color 0.2s ease-in-out;
+    z-index: 1000;
+}
+
+.close-button--small {
+    width: 18px;
+    height: 18px;
+}
+
+.close-button--medium {
+    width: 24px;
+    height: 24px;
+}
+
+.close-button--large {
+    width: 32px;
+    height: 32px;
+}
+
+.close-button--small span,
+.close-button--medium span,
+.close-button--large span {
+    transform: translateY(-1px);
+    color: var(--colour-white);
+}
+
+.close-button--small span {
+    font-size: var(--font-size-s);
+}
+
+.close-button--medium span {
+    font-size: var(--font-size-m);
+}
+
+.close-button--large span {
+    font-size: var(--font-size-l);
+}
+
+.close-button:hover,
+.close-button:focus {
+    background-color: var(--colour-primary);
+}
+
+.close-button--top-left,
+.close-button--top-right,
+.close-button--bottom-left,
+.close-button--bottom-right {
+    position: absolute;
+    margin: auto;
+}
+
+.close-button--top-left {
+    top: var(--space-s);
+    left: var(--space-s);
+}
+
+.close-button--top-right {
+    top: var(--space-s);
+    right: var(--space-s);
+}
+
+.close-button--bottom-left {
+    bottom: var(--space-s);
+    left: var(--space-s);
+}
+
+.close-button--bottom-right {
+    bottom: var(--space-s);
+    right: var(--space-s);
+}

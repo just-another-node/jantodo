@@ -1,0 +1,16 @@
+.toast-stack {
+    width: var(--toast-width);
+    min-height: 0px;
+    max-height: calc(100vh - (4 * var(--space-s)));
+    overflow-x: hidden;
+    overflow-y: scroll;
+    position: absolute;
+    margin: auto;
+    right: var(--space-s);
+    bottom: var(--space-s);
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+    flex-direction: column-reverse;
+    z-index: 10000;
+}

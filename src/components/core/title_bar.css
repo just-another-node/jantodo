@@ -1,0 +1,13 @@
+.title-bar {
+    width: 100vw;
+    height: var(--title-bar-height);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.title-bar__drag {
+    width: 100%;
+    height: var(--title-bar-height);
+    cursor: default;
+}

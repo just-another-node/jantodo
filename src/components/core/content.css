@@ -1,0 +1,27 @@
+.content {
+    background-color: var(--colour-white);
+}
+
+.app--light .content {
+    background-color: var(--colour-white);
+}
+
+.app--dark .content {
+    background-color: var(--colour-grey-80);
+}
+
+.content--desktop {
+    width: calc(var(--content-width) - (2 * var(--space-m)));
+    height: calc(var(--app-content-height) - (2 * var(--space-s)));
+    padding-left: var(--space-m);
+    padding-right: var(--space-m);
+    padding-top: var(--space-s);
+    padding-bottom: var(--space-s);
+}
+
+/* TODO */
+.content--mobile {
+    flex-shrink: 0;
+    width: 100vw;
+    height: 100vh;
+}

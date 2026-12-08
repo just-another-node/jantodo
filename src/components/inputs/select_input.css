@@ -1,0 +1,45 @@
+.select-input {
+    width: 100%;
+    min-height: 30px;
+    position: relative;
+}
+
+.select-input select {
+    appearance: none;
+    width: 100%;
+    font-size: var(--font-size-s);
+    padding: var(--space-xs);
+    background-color: #fff;
+    border: 2px solid var(--colour-grey-20);
+    border-radius: 5px;
+    color: var(--colour-grey-80);
+    cursor: pointer;
+    outline: none;
+}
+
+.select-input select:focus {
+    border: 2px solid var(--colour-primary);
+}
+
+.select-input::before,
+.select-input::after {
+    --size: 0.3rem;
+    position: absolute;
+    content: "";
+    right: 1rem;
+    pointer-events: none;
+}
+
+.select-input::before {
+    border-left: var(--size) solid transparent;
+    border-right: var(--size) solid transparent;
+    border-bottom: var(--size) solid var(--colour-grey-80);
+    top: 40%;
+}
+
+.select-input::after {
+    border-left: var(--size) solid transparent;
+    border-right: var(--size) solid transparent;
+    border-top: var(--size) solid var(--colour-grey-80);
+    top: 55%;
+}

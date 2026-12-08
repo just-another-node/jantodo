@@ -1,0 +1,39 @@
+.colour-button {
+    min-width: 10px;
+    max-width: 100px;
+    height: 36px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: var(--font-size-s);
+    gap: 5px;
+    border: none;
+    outline: none;
+    background-color: var(--colour-grey-50);
+    color: var(--colour-white);
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+    border-radius: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.colour-button:focus,
+.colour-button:hover {
+    border: 2px solid var(--colour-grey-80);
+}
+
+.colour-button--small {
+    width: 18px;
+    height: 18px;
+}
+
+.colour-button--medium {
+    width: 24px;
+    height: 24px;
+}
+
+.colour-button--large {
+    width: 32px;
+    height: 32px;
+}

@@ -1,0 +1,104 @@
+.manage-tags {
+    width: 500px;
+    min-height: 100px;
+    background-color: var(--colour-grey-10);
+    border-radius: 5px;
+    padding: var(--space-s);
+    position: relative;
+}
+
+.manage-tags--mobile {
+    width: 80vw;
+}
+
+.manage-tags h1 {
+    padding: 0;
+    margin: 0;
+    color: var(--colour-grey-80);
+}
+
+.manage-tags__list {
+    width: 100%;
+    min-height: 10px;
+    max-height: 400px;
+    overflow: scroll;
+    margin-top: var(--space-s);
+    border-radius: 5px;
+}
+
+.manage-tags__list__row {
+    width: calc(100% - (2 * var(--space-xs)));
+    height: 40px;
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--colour-grey-30);
+    padding-left: var(--space-xs);
+    padding-right: var(--space-xs);
+}
+
+.manage-tags__list__row:nth-child(odd) {
+    background-color: var(--colour-grey-20);
+}
+
+.manage-tags__list__row__name {
+    width: 300px;
+    height: 40px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.manage-tags__list__row__name span {
+    color: var(--colour-grey-80);
+    font-size: var(--font-size-s);
+    margin-left: 10px;
+}
+
+.manage-tags__list__row__funcs {
+    width: 100px;
+    height: 40px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 5px;
+}
+
+.manage-tags__add form {
+    width: 100%;
+    height: 40px;
+    margin-top: var(--space-s);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.manage-tags__add__input {
+    width: 400px;
+    height: 40px;
+}
+
+.manage-tags__add__button {
+    height: 40px;
+}
+
+.manage-tags__edit-wrapper {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    margin: auto;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    background-color: var(--colour-grey-70-90);
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.tags-none {
+    color: var(--colour-grey-80);
+    font-size: var(--font-size-s);
+}

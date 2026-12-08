@@ -1,0 +1,36 @@
+.add-button {
+    min-width: 10px;
+    max-width: 100px;
+    height: 36px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: var(--font-size-s);
+    gap: 5px;
+    border: none;
+    outline: none;
+    background-color: var(--colour-primary-50);
+    color: var(--colour-white);
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+    border-radius: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.add-button:focus,
+.add-button:hover {
+    background-color: var(--colour-primary-40);
+}
+
+.add-button--small {
+    height: 28px
+}
+
+.add-button--medium {
+    height: 36px;
+}
+
+.add-button--large {
+    height: 42px;
+}

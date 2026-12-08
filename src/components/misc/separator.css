@@ -1,0 +1,50 @@
+.separator {
+    width: 100%;
+    height: 1px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.separator--left {
+    align-items: left;
+}
+
+.separator--right {
+    align-items: right;
+}
+
+.separator--center {
+    align-items: center;
+}
+
+.separator__inner {
+    width: 70%;
+    height: 1px;
+}
+
+.separator__inner--mobile {
+    width: 90%;
+}
+
+.separator__inner--primary {
+    background-color: var(--colour-primary);
+}
+
+.separator__inner--secondary {
+    background-color: var(--colour-secondary);
+}
+
+.separator__inner--white {
+    background-color: var(--colour-white);
+}
+
+.separator__inner--light {
+    background-color: var(--colour-grey-20);
+}
+
+.separator__inner--dark {
+    background-color: var(--colour-grey-70);
+}

@@ -1,0 +1,20 @@
+[application]
+name = "JanToDo"
+
+[web.app]
+title = "JanToDo"
+
+[bundle]
+identifier = "com.jan.todo"
+publisher = "justanothernode"
+copyright = "Copyright 2026 justanothernode"
+category = "Productivity"
+short_description = "TODO"
+long_description = "TODO"
+icon = [
+    "assets/app-icons/favicon.ico",
+    "assets/app-icons/icon.icns",
+    "assets/app-icons/icon.ico",
+    "assets/app-icons/icon.png",
+]
+
